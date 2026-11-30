@@ -1,0 +1,14 @@
+/* Finestra di login/registrazione: usa le variabili di style.css */
+.auth-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.76);backdrop-filter:blur(10px);z-index:60;display:grid;place-items:center;padding:20px}
+.auth-modal{position:relative;width:100%;max-width:400px;background:var(--panel);border:1px solid rgba(168,85,247,.35);border-radius:28px;padding:42px 36px 34px;box-shadow:0 40px 100px #000}
+.auth-modal h2{font:700 30px "Space Grotesk",sans-serif;letter-spacing:-1px;margin-bottom:24px}
+.auth-close{position:absolute;right:15px;top:12px;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:rgba(0,0,0,.4);color:#fff;font-size:25px;cursor:pointer}
+.auth-modal input{width:100%;height:50px;margin-bottom:12px;padding:0 16px;background:#14142c;border:1px solid rgba(168,85,247,.3);border-radius:14px;color:#fff;font:inherit;font-size:15px;outline:0}
+.auth-modal input::placeholder{color:#777693}
+.auth-modal input:focus{border-color:var(--purple2)}
+.auth-error{margin-bottom:12px;color:#fb7185;font-size:13px}
+.auth-submit{width:100%;border:0;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-weight:800;padding:15px 23px;border-radius:13px;cursor:pointer;transition:.2s}
+.auth-submit:hover{transform:translateY(-1px);box-shadow:0 8px 25px rgba(124,58,237,.35)}
+.auth-submit:disabled{opacity:.6;cursor:wait;transform:none}
+.auth-switch{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+.auth-switch button{background:none;border:0;color:#d8b4fe;font:inherit;font-weight:800;cursor:pointer}
